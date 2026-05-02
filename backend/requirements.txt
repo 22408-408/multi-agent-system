@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+langchain
+langgraph
+openai
+qdrant-client
+redis
+celery
+psycopg2-binary
+sqlalchemy
+python-dotenv
+pydantic
+httpx
+tiktoken
